@@ -1,3 +1,4 @@
+-keep class  com.zoualfkar.flutter_zoom.**{*;}
 -keep class  us.zoom.**{*;}
 -keep class  com.zipow.**{*;}
 -keep class  us.zipow.**{*;}
