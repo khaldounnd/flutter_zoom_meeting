@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Theme applied to ZmConfActivity (Zoom meeting UI) on API < 35.
+      On Android 14 and below, no edge-to-edge enforcement exists, so a
+      plain AppCompat theme is sufficient.
+    -->
+    <style name="ZmConfActivityTheme" parent="Theme.AppCompat.NoActionBar" />
+</resources>

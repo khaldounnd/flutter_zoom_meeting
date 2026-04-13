@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      On Android 15 (API 35), apps targeting SDK 35 get edge-to-edge
+      enforced by the system: the status bar and navigation bar become
+      transparent and content draws behind them. The bundled Zoom
+      Meeting SDK (mobilertc.aar) positions its in-meeting UI (close
+      button, header) with fixed offsets and does not account for
+      system-bar insets, which causes visible overlap.
+
+      We opt this single activity out of edge-to-edge enforcement so
+      the Zoom UI renders within the safe window area. The rest of the
+      host app remains unaffected.
+    -->
+    <style name="ZmConfActivityTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>
